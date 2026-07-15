@@ -1,0 +1,67 @@
+@import "../mixins/mixins";
+@import "../vireables/vireables";
+
+.homeIntervyu__section{
+    background-color: #F0F0F0;
+}
+
+.homeIntervyu{
+    width: 1336px;
+    margin-top: 30px;
+    padding-bottom: 35px;
+
+    &__item{
+        width: 1336px;
+        @include flex;
+        padding-top: 25px;
+    }
+
+    &__item a{
+        text-decoration: none;
+    }
+
+    &__cards{
+        width: 1336px;
+        margin-top: 50px;
+        @include flex;
+
+        &__card{
+            width: 289px;
+            height: 361px;
+            background-color: #FFFFFF;
+            padding: 0 15px;
+
+            &__item1{
+                width: 319px;
+                @include flex;
+                margin-bottom: 30px;
+
+                &__img{
+                    margin-top: -20px;
+                    margin-left: -40px;
+                }
+
+                &__title{
+                    font-family: Montserrat;
+                    font-weight: 700;
+                    font-size: 28px;
+                    line-height: 100%;
+                    letter-spacing: 0%;
+                    color: #E3E3E3;
+                    transform: rotate(-90deg);
+                    margin-left: 20px;
+                }
+            }
+            
+            &__text{
+                width: 251px;
+                font-family: Montserrat;
+                font-weight: 700;
+                font-size: 16px;
+                line-height: 23px;
+                letter-spacing: 0%;
+                color: #000000;
+            }
+        }
+    }
+}

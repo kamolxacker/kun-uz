@@ -1,0 +1,36 @@
+@import "../mixins/mixins";
+@import "../vireables/vireables";
+
+.header__bottom__section{
+    background-color: white;
+}
+
+.header__bottom{
+    max-width: 1336px;
+    height: 43px;
+    align-items: center;
+    background-color: #F0F0F0;
+    margin-top: 20px;
+    @include flex;
+
+    &__ul{
+        width: 1299px;
+        height: 15px;
+        @include flex;
+        margin-right: 120px;
+
+        &__li a{
+            font-family: Montserrat;
+            font-weight: 400;
+            font-size: 12px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            color: #000000;
+            text-decoration: none;
+        }
+
+        &__li a:hover{
+            color: $main-hover;
+        }
+    }
+}

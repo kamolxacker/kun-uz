@@ -1,0 +1,44 @@
+@import "../mixins/mixins";
+@import "../vireables/vireables";
+
+.app-banner__section{
+    background-color: #FFFFFF;
+}
+
+.app-banner{
+    width: 1337px;
+    height: 265px;
+    background-image: url(../../images/app-banner_bg.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    
+    &__department{
+        width: 990px;
+        @include flex;
+        align-items: center;
+        margin-left: 280px;
+        padding-top: 100px;
+        
+        &__item{
+            width: 342px;
+
+            &__title{
+                font-family: Montserrat;
+                font-weight: 700;
+                font-size: 24px;
+                line-height: 30px;
+                letter-spacing: 0%;
+                color: #1C307A;
+            }
+
+            &__text{
+                font-family: Montserrat;
+                font-weight: 400;
+                font-size: 14px;
+                line-height: 18px;
+                letter-spacing: 0%;
+                color: #000000;
+            }
+        }
+    }
+}

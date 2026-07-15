@@ -1,0 +1,119 @@
+@import "../mixins/mixins";
+@import "../vireables/vireables";
+
+.header__section{
+    background-color: #FFFFFF;
+}
+
+.header{
+    max-width: 1336px;
+    @include flex;
+    align-items: center;
+    margin-top: 10px;
+
+    &__ul{
+        height: 17px;
+        @include flexGap;
+        
+        &__link a{
+            font-family: Montserrat;
+            font-weight: 700;
+            font-size: 14px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            color: #000000;
+            text-decoration: none;
+        }
+
+        &__link a:hover{
+            color: $main-hover;
+        }
+    }
+    
+    &__search{
+        display: none;
+        height: 35px;
+
+        overflow: hidden;
+        opacity: 0;
+
+        display: flex;
+        align-items: center;
+
+        background: #F5F5F5;
+        border-radius: 50px;
+
+        transition: .4s;
+        @include flex;
+        // margin-right: 200px;
+        text-align: center;
+        background-color: #F5F5F5;
+        border-radius: 50px;
+
+        &__img{
+            margin: 8px;
+        }
+        
+        &__input{
+            width: 800px;
+            height: 35px;
+            color: #000000;
+            background-color: #F5F5F5;
+            border: 0px;
+            border-radius: 50px;
+        }
+
+        &__input:active{
+            border: 0px;
+        }
+
+    }
+
+    &__item{
+        width: 155px;
+        height: 27px;
+        @include flex;
+        align-items: center;
+
+        &__bt{
+            width: 120px;
+            @include flex;
+            align-items: center;
+        }
+
+        &__search{
+            width: 27px;
+            height: 27px;
+            background-color: #E6E6E6;
+            border: 0px;
+            border-radius: 50px;
+            align-items: center;
+        }
+    }
+}
+
+.header__search{
+    display: none;
+    width:0;
+    overflow:hidden;
+    opacity:0;
+    transition:.4s;
+}
+
+.header.active .header__search{
+    display:flex;
+    width:830px;
+    opacity:1;
+}
+
+.header.active .header__ul{
+    display:none;
+}
+
+.header.active .header__item__search{
+    background:#ddd;
+}
+
+.header.active .header__item__search img{
+    content:url("../../images/header-close.svg");
+}

@@ -1,0 +1,33 @@
+@import "../mixins/mixins";
+@import "../vireables/vireables";
+
+.footer__section{
+    background-color: #17206A;
+}
+
+.footer{
+    width: 1337px;
+    @include flex;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    align-items: center;
+
+    &__left{
+        width: 1000px;
+
+        &__text{
+            font-family: Montserrat;
+            font-weight: 300;
+            font-size: 13px;
+            line-height: 18px;
+            letter-spacing: -0.5%;
+            color: #FFFFFF;
+            margin: 0;
+        }
+    }
+
+    &__right{
+        width: 255px;
+        @include flex;
+    }
+}
