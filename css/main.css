@@ -779,6 +779,7 @@
   color: #000000;
 }
 .home-nav__video__top__link {
+  text-decoration: none;
   font-family: Montserrat;
   font-weight: 600;
   font-size: 14px;
@@ -786,7 +787,6 @@
   letter-spacing: 0%;
   text-align: right;
   color: #17206A;
-  text-decoration: none;
   align-items: center;
 }
 .home-nav__video__bottom {

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="uz">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
@@ -20,33 +20,33 @@
             <header class="header">
                 <img src="./images/logo.svg" alt="logo" class="header__logo" width="75" height="30">
                 <ul class="header__ul">
-                    <li class="header__ul__link"><a href="https://kun.uz/news/category/uzbekiston">O'zbekiston</a></li>
-                    <li class="header__ul__link"><a href="https://kun.uz/news/category/jahon">Jahon</a></li>
-                    <li class="header__ul__link"><a href="https://kun.uz/news/category/iqtisodiyot">iqtisodiyot</a></li>
-                    <li class="header__ul__link"><a href="https://kun.uz/news/category/jamiyat">Jamiyat</a></li>
-                    <li class="header__ul__link"><a href="https://kun.uz/news/category/sport">Sport</a></li>
-                    <li class="header__ul__link"><a href="https://kun.uz/news/category/texnologiya">Texnologiya</a></li>
-                    <li class="header__ul__link"><a href="">Kun.uz light</a></li>
-                    <li class="header__ul__link"><a href="">Audio xabar</a></li>
+                    <li class="header__ul__link"><a href="https://kun.uz/news/category/uzbekiston" data-key="uzbekiston">O'zbekiston</a></li>
+                    <li class="header__ul__link"><a href="https://kun.uz/news/category/jahon" data-key="jahon">Jahon</a></li>
+                    <li class="header__ul__link"><a href="https://kun.uz/news/category/iqtisodiyot" data-key="iqtisodiyot">iqtisodiyot</a></li>
+                    <li class="header__ul__link"><a href="https://kun.uz/news/category/jamiyat" data-key="jamiyat">Jamiyat</a></li>
+                    <li class="header__ul__link"><a href="https://kun.uz/news/category/sport" data-key="sport">Sport</a></li>
+                    <li class="header__ul__link"><a href="https://kun.uz/news/category/texnologiya" data-key="texnologiya">Texnologiya</a></li>
+                    <li class="header__ul__link"><a href="https://kun.uz/news/category/foydali" data-key="kun.uz light">Kun.uz light</a></li>
+                    <li class="header__ul__link"><a href="https://kun.uz/news/audio/list" data-key="audio xabar">Audio xabar</a></li>
                 </ul>
 
                 <div class="header__search">
                     <img class="header__search__img" src="./images/search.svg" alt="search" width="14" height="14">
-                    <input class="header__search__input" type="text" placeholder="Qidirish">
+                    <input class="header__search__input" type="text" placeholder="Qidirish" data-key-placeholder="search">
                 </div>
 
                 <div class="header__item">
                     <div class="dropdown">
                         <button class="btn lang-btn dropdown-toggle" type="button" data-bs-toggle="dropdown"
-                            aria-expanded="false">
+                            aria-expanded="false" data-key="language">
                             O'zbekcha
                         </button>
 
                         <ul class="dropdown-menu lang-menu">
-                            <li><a class="dropdown-item" href="#">O'zbekcha</a></li>
-                            <li><a class="dropdown-item" href="#">Ўзбекча</a></li>
-                            <li><a class="dropdown-item" href="#">Русский</a></li>
-                            <li><a class="dropdown-item" href="#">English</a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="uz">O'zbekcha</a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="oz">Ўзбекча</a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="ru">Русский</a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="en">English</a></li>
                         </ul>
                     </div>
                     <button class="header__item__search"><img src="./images/search.svg" alt="search" width="11"
@@ -59,22 +59,22 @@
     <section class="header__bottom__section">
         <div class="container">
             <header class="header__bottom">
-                <img src="./images/header_bottom-img.svg" alt="Hududlar" width="86" height="43">
+                <img src="./images/header_bottom-img.svg" alt="Hududlar" width="86" height="43" data-key-alt="regions">
                 <ul class="header__bottom__ul">
-                    <li class="header__bottom__ul__li"><a href="">Toshkent</a></li>|
-                    <li class="header__bottom__ul__li"><a href="">Qoraqalpog‘iston</a></li>|
-                    <li class="header__bottom__ul__li"><a href="">Andijon</a></li>|
-                    <li class="header__bottom__ul__li"><a href="">Farg‘ona</a></li>|
-                    <li class="header__bottom__ul__li"><a href="">Namangan</a></li>|
-                    <li class="header__bottom__ul__li"><a href="">Samarqand</a></li>|
-                    <li class="header__bottom__ul__li"><a href="">Buxoro</a></li>|
-                    <li class="header__bottom__ul__li"><a href="">Xorazm</a></li>|
-                    <li class="header__bottom__ul__li"><a href="">Surxondaryo</a></li>|
-                    <li class="header__bottom__ul__li"><a href="">Qashqadaryo</a></li>|
-                    <li class="header__bottom__ul__li"><a href="">Jizzax</a></li>|
-                    <li class="header__bottom__ul__li"><a href="">Sirdaryo</a></li>|
-                    <li class="header__bottom__ul__li"><a href="">Toshkent vil.</a></li>|
-                    <li class="header__bottom__ul__li"><a href="">Navoiy</a></li>
+                    <li class="header__bottom__ul__li"><a href="" data-key="tashkent">Toshkent</a></li>|
+                    <li class="header__bottom__ul__li"><a href="" data-key="karakalpakstan">Qoraqalpog‘iston</a></li>|
+                    <li class="header__bottom__ul__li"><a href="" data-key="andijan">Andijon</a></li>|
+                    <li class="header__bottom__ul__li"><a href="" data-key="fergana">Farg‘ona</a></li>|
+                    <li class="header__bottom__ul__li"><a href="" data-key="namangan">Namangan</a></li>|
+                    <li class="header__bottom__ul__li"><a href="" data-key="samarkand">Samarqand</a></li>|
+                    <li class="header__bottom__ul__li"><a href="" data-key="bukhara">Buxoro</a></li>|
+                    <li class="header__bottom__ul__li"><a href="" data-key="khorezm">Xorazm</a></li>|
+                    <li class="header__bottom__ul__li"><a href="" data-key="surkhandarya">Surxondaryo</a></li>|
+                    <li class="header__bottom__ul__li"><a href="" data-key="kashkadarya">Qashqadaryo</a></li>|
+                    <li class="header__bottom__ul__li"><a href="" data-key="jizzakh">Jizzax</a></li>|
+                    <li class="header__bottom__ul__li"><a href="" data-key="syrdarya">Sirdaryo</a></li>|
+                    <li class="header__bottom__ul__li"><a href="" data-key="tashkent_region">Toshkent vil.</a></li>|
+                    <li class="header__bottom__ul__li"><a href="" data-key="navoiy">Navoiy</a></li>
                 </ul>
             </header>
         </div>
@@ -92,9 +92,9 @@
                         <div class="homeHero__left__card1__item">
                             <time datetime="20:41 / 15.03.2021" class="homeHero__left__card1__item__time"><img
                                     src="./images/time.svg" alt="time" width="13" height="15">20:41 / 15.03.2021</time>
-                            <h1 class="homeHero__left__card1__item__title">Mendan nima qolar, ikki misra she’r. Ikki
+                            <h1 class="homeHero__left__card1__item__title" data-key="hero_title">Mendan nima qolar, ikki misra she’r. Ikki
                                 sandiq kitob bir uyum tuproq....</h1>
-                            <p class="homeHero__left__card1__item__text">Lorem ipsum dolor sit amet, consectetur
+                            <p class="homeHero__left__card1__item__text" data-key="hero_text">Lorem ipsum dolor sit amet, consectetur
                                 adipiscing elit. Nunc tortor, nec lectus purus ligula sit aliquam, orci. Id pretium et,
                                 porttitor mauris. Feugiat neque suspendisse ornare suspendisse. Ante quis enim tortor
                                 viverra lobortis. Mauris, in cras urna augue est vel gravida. Sit lacus, dictum neque
@@ -685,8 +685,8 @@
                     </div>
                     <!-- app -->
                     <div class="app-banner__department__app">
-                        <a href="https://apps.apple.com/us/app/kun-uz/id1042740093"><img src="./images/apple-store.svg" alt="apple-store" width="173" height="54"></a>
-                        <a href="https://play.google.com/store/apps/details?id=uz.kun.app"><img src="./images/google-play.svg" alt="google-play" width="173" height="54"></a>
+                        <a href="https://apps.apple.com/us/app/kun-uz/id1042740093" target="_blank"><img src="./images/apple-store.svg" alt="apple-store" width="173" height="54"></a>
+                        <a href="https://play.google.com/store/apps/details?id=uz.kun.app" target="_blank"><img src="./images/google-play.svg" alt="google-play" width="173" height="54"></a>
                     </div>
                 </div>
             </div>
@@ -725,7 +725,7 @@
                     <a href="https://telegram.me/kunuzofficial" class="footer__right__img" target="_blank"><img src="./images/telegram.svg" alt="Telegram" class="footer__right__img" width="21" height="18"></a>
                     <a href="https://x.com/KunUzNews" class="footer__right__img" target="_blank"><img src="./images/twiter.svg" alt="Twiter" class="footer__right__img" width="22" height="18"></a>
                     <a href="" class="footer__right__img" target="_blank"><img src="./images/youtube.svg" alt="Youtube" class="footer__right__img" width="26" height="18"></a>
-                    <a href="#" class="footer__right__img" ><img src="./images/rss.svg" alt="RSS" class="footer__right__img" width="18" height="18"></a>
+                    <a href="https://kun.uz/news/rss" class="footer__right__img" target="_blank"><img src="./images/rss.svg" alt="RSS" class="footer__right__img" width="18" height="18"></a>
                 </div>
             </footer>
         </div>
